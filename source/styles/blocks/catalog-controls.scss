@@ -1,0 +1,77 @@
+.catalog__controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  @media (min-width: $tablet) {
+    justify-content: flex-end;
+    margin-bottom: 30px;
+    gap: 20px;
+  }
+
+  @media (min-width: $desktop) {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+}
+
+.catalog__sort-wrapper {
+  position: relative;
+  display: flex;
+}
+
+.catalog__sort {
+  padding: 4px 10px;
+  appearance: none;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: $base-primary;
+  cursor: pointer;
+  font-family: inherit;
+
+  &:hover,
+  &:focus {
+    background: $base-secondary;
+  }
+
+  @media (min-width: $tablet) {
+    padding: 4px 2px;
+  }
+}
+
+
+.catalog__sort-wrapper::after {
+  content: "";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 6px;
+  mask-image: url("../../../icons/stack.svg#arrowD");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  background-color: $base-primary;
+  pointer-events: none;
+
+  @media (min-width: $tablet) {
+    right: 11px;
+  }
+}
+
+.catalog__sort-wrapper:focus-within::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.catalog__sort-label {
+  color: $base-black;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-left: 13px;
+}

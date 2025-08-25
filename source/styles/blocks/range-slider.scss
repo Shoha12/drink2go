@@ -1,0 +1,57 @@
+.my-target {
+  background: #e6e6e6;
+  border: none;
+  height: 2px;
+  margin: 12px 0;
+  width: 100%;
+}
+
+.my-base {
+  background-color: $light-grey;
+}
+
+.my-connect {
+  background: $primary-lighter;
+}
+
+.my-horizontal .my-handle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  right: -12px;
+  top: -12px;
+  border: 2px solid $primary-lighter;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: none;
+}
+
+.my-handle::before,
+.my-handle::after {
+  display: none;
+}
+
+.my-touch-area {
+  &:hover,
+  &:focus {
+    background-color: $primary-opacity;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+  }
+
+  &:active {
+    background-color: $base-primary;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.my-target[disabled] .my-handle {
+  background: $base-grey;
+  border-color: $base-grey;
+  cursor: not-allowed;
+}

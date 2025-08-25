@@ -1,0 +1,33 @@
+/* Vendor */
+@import "../vendor/nouislider.css";
+
+/* GLOBAL */
+@import "./common/mixins.scss";
+@import "./common/variables.scss";
+@import "./common/fonts.scss";
+@import "./common/global.scss";
+@import "./common/visually-hidden.scss";
+
+
+/* BLOCKS */
+@import "./blocks/page__container.scss";
+@import "./blocks/header.scss";
+@import "./blocks/nav.scss";
+@import "./blocks/nav-list.scss";
+@import "./blocks/menu-list.scss";
+@import "./blocks/user-list.scss";
+@import "./blocks/burger.scss";
+@import "./blocks/buttons.scss";
+@import "./blocks/title.scss";
+@import "./blocks/slider.scss";
+@import "./blocks/features.scss";
+@import "./blocks/catalog.scss";
+@import "./blocks/range-slider.scss";
+@import "./blocks/custom-radio.scss";
+@import "./blocks/toogle-checkbox.scss";
+@import "./blocks/catalog-controls.scss";
+@import "./blocks/product-list.scss";
+@import "./blocks/pagination-list.scss";
+@import "./blocks/map.scss";
+@import "./blocks/footer.scss";
+@import "./blocks/author.scss";

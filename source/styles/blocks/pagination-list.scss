@@ -1,0 +1,163 @@
+.pagination-list {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+  margin-top: 44px;
+  justify-content: center;
+  align-items: center;
+
+  @media (min-width: $tablet) {
+    margin-top: 70px;
+    justify-content: flex-end;
+  }
+
+  @media (min-width: $desktop) {
+    margin-top: 67px;
+  }
+}
+
+.pagination-list__item {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $base-white;
+  border-radius: 4px;
+
+  @media (min-width: $tablet) {
+    width: auto;
+    height: auto;
+  }
+
+  &--current {
+    background-color: transparent;
+  }
+}
+
+.pagination-list__page {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: $base-white;
+  color: $base-primary;
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  @media (min-width: $tablet) {
+    width: 40px;
+    height: 40px;
+  }
+
+  &:hover {
+    background-color: $primary-lighter;
+    color: $base-white;
+  }
+
+  &:focus {
+    background-color: $primary-lighter;
+    color: $base-white;
+  }
+
+  &:active {
+    background-color: $primary-darker;
+    color: $base-white;
+  }
+
+  &:disabled {
+    background-color: $light-grey;
+    color: $base-white;
+  }
+}
+
+.pagination-list__page--current {
+  background-color: transparent;
+  color: $base-black;
+  font-weight: 600;
+
+  &:hover,
+  &:focus,
+  &:active {
+    background-color: transparent;
+    color: $base-black;
+  }
+}
+
+.pagination-list__link-icon {
+  fill: currentColor;
+
+  @media (min-width: $tablet) {
+    display: none;
+  }
+}
+
+.pagination-list__control {
+  width: 100%;
+  height: 100%;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: $base-white;
+  color: $base-primary;
+
+  @media (min-width: $tablet) {
+    padding: 8px 20px;
+    background: none;
+  }
+
+  @media (min-width: $desktop) {
+    padding: 8px 20px;
+  }
+
+  &--prev {
+    @media (min-width: $tablet) {
+      background: none;
+      max-width: 91px;
+    }
+  }
+
+  &--next {
+    @media (min-width: $tablet) {
+      background: none;
+      max-width: 104px;
+    }
+  }
+
+  &:hover,
+  &:focus {
+    background-color: $primary-lighter;
+    color: $base-white;
+  }
+
+  &:active {
+    background-color: $primary-darker;
+    color: $base-white;
+  }
+
+  &:disabled {
+    background-color: $light-grey;
+    color: $base-white;
+  }
+}
+
+.pagination-list__text {
+  display: none;
+
+  @media (min-width: $tablet) {
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: inherit;
+  }
+}

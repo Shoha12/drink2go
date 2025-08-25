@@ -1,0 +1,111 @@
+.user-list {
+  display: flex;
+  list-style-type: none;
+  margin-left: auto;
+  flex-wrap: wrap;
+
+  @media (min-width: $desktop) {
+    gap: 20px;
+  }
+}
+
+.user-list__text {
+  display: none;
+
+  @media (min-width: $tablet) {
+    display: none;
+  }
+
+  @media (min-width: $desktop) {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    text-transform: uppercase;
+    color: $base-black;
+  }
+}
+
+.user-list__item {
+  width: 60px;
+  height: 60px;
+
+  @media (min-width: $tablet) {
+    height: 80px;
+  }
+
+  @media (min-width: $desktop) {
+    width: 129px;
+  }
+}
+
+.user-list__item:nth-of-type(1) {
+  @media (min-width: $desktop) {
+    width: 112px;
+  }
+}
+
+.user-list__item > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+
+  @media (min-width: $tablet) {
+    width: 60px;
+    height: 80px;
+  }
+
+  @media (min-width: $desktop) {
+    width: 129px;
+    gap: 8px;
+    text-decoration: none;
+  }
+}
+
+.user-list__item:nth-of-type(1) > a {
+  @media (min-width: $desktop) {
+    width: 112px;
+  }
+}
+
+.user-list__link {
+  &:hover,
+  &:focus {
+    .user-list__text {
+      color: $base-primary;
+    }
+
+    .user-list__icon {
+      background-color: $base-primary;
+    }
+  }
+
+  &:active {
+    background-color: $base-secondary;
+
+    .user-list__text {
+      color: $base-primary;
+    }
+
+    .user-list__icon {
+      background-color: $base-primary;
+    }
+  }
+}
+
+.user-list__icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-color: $base-black;
+
+  &--login {
+    mask-image: url("../../../icons/stack.svg#user");
+  }
+
+  &--cart {
+    mask-image: url("../../../icons/stack.svg#cart");
+  }
+}

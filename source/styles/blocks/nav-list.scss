@@ -1,0 +1,22 @@
+.nav-list__logo-text {
+  display: none;
+
+  @media (min-width: $desktop) {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.33;
+    color: $base-black;
+    margin-left: 20px;
+  }
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-list__logo-img {
+  display: inline-block;
+}

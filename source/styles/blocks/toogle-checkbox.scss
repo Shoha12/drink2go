@@ -1,0 +1,73 @@
+
+.toggle {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle__slider {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  background: #cccccc;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.toggle__slider::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: $base-white;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.catalog-form__checkbox:checked + .toggle {
+  border-color: $base-primary;
+}
+
+.catalog-form__checkbox:checked + .toggle .toggle__slider {
+  display: block;
+  background-color: $base-primary;
+}
+
+.catalog-form__checkbox:not(:checked):not(:disabled):hover + .toggle,
+.catalog-form__checkbox:not(:checked):not(:disabled):focus + .toggle,
+.catalog-form__checkbox:not(:checked):not(:disabled):focus-visible + .toggle {
+  border-color: $base-primary;
+}
+
+.catalog-form__checkbox:not(:checked):hover + .toggle .toggle__slider,
+.catalog-form__checkbox:not(:checked):focus + .toggle .toggle__slider,
+.catalog-form__checkbox:not(:checked):focus-visible + .toggle .toggle__slider {
+  display: block;
+  background-color: $primary-opacity;
+  outline: 2px solid $base-primary;
+}
+
+
+.catalog-form__checkbox:disabled + .toggle {
+  border-color: $base-grey;
+}
+
+.catalog-form__list-label:has(.catalog-form__checkbox:disabled) {
+  color: $base-grey;
+  cursor: not-allowed;
+}
+
+.catalog-form__checkbox:disabled:not(:checked) + .toggle .toggle__slider {
+  background-color: $base-grey;
+  cursor: not-allowed;
+  outline: none;
+}
+
+.catalog-form__checkbox:disabled:checked + .toggle .toggle__slider {
+  display: block;
+  background-color: $base-grey;
+  cursor: not-allowed;
+}

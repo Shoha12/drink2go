@@ -1,0 +1,58 @@
+.custom-radio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid $base-grey;
+  border-radius: 50%;
+}
+
+.custom-radio__checkmark {
+  width: 16px;
+  height: 16px;
+  border-radius: 13px;
+  display: none;
+  background-color: $base-primary;
+}
+
+.control-input-radio:checked + .custom-radio {
+  border-color: $base-primary;
+}
+
+.control-input-radio:checked + .custom-radio .custom-radio__checkmark {
+  background-color: $base-primary;
+}
+
+.control-input-radio:not(:checked):not(:disabled):hover + .custom-radio,
+.control-input-radio:not(:checked):not(:disabled):focus + .custom-radio,
+.control-input-radio:not(:checked):not(:disabled):focus-visible + .custom-radio {
+  border-color: $base-primary;
+}
+
+.control-input-radio:not(:checked):hover + .custom-radio .custom-radio__checkmark,
+.control-input-radio:not(:checked):focus + .custom-radio .custom-radio__checkmark,
+.control-input-radio:not(:checked):focus-visible + .custom-radio .custom-radio__checkmark {
+  display: block;
+  background-color: $primary-opacity;
+}
+
+
+.control-input-radio:disabled + .custom-radio {
+  border-color: $base-grey;
+}
+
+.catalog-form__list-label:has(.control-input-radio:disabled) {
+  color: $base-grey;
+  cursor: not-allowed;
+}
+
+.control-input-radio:disabled:not(:checked) + .custom-radio .custom-radio__checkmark {
+  display: none;
+}
+
+.control-input-radio:disabled:checked + .custom-radio .custom-radio__checkmark {
+  display: block;
+  background-color: $base-grey;
+  cursor: not-allowed;
+}

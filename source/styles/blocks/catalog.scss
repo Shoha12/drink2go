@@ -1,0 +1,244 @@
+.catalog {
+  padding: 50px 0 44px;
+  background-color: $lightest-grey-bg;
+
+  @media (min-width: $tablet) {
+    padding: 80px 0 90px;
+  }
+
+
+  @media (min-width: $desktop) {
+    padding: 100px 0 120px;
+  }
+}
+
+.catalog__layout {
+  @media (min-width: $desktop) {
+    display: grid;
+    grid-template-columns: 317px 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+}
+
+.catalog__pagination {
+  @media (min-width: $desktop) {
+    grid-column: 2;
+  }
+}
+
+.catalog__title {
+  display: block;
+  color: $base-black;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 20px;
+
+  @media (min-width: $tablet) {
+    font-size: 42px;
+    line-height: 64px;
+  }
+
+  @media (min-width: $desktop) {
+    margin-bottom: 36px;
+  }
+}
+
+.catalog__badge {
+  margin-bottom: 6px;
+}
+
+.catalog-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+
+  @media (min-width: $tablet) {
+    grid-template-columns: repeat(3, 223px);
+    gap: 40px 30px;
+  }
+
+  @media (min-width: $desktop) {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.catalog-form__group {
+  border: none;
+}
+
+.catalog-form__legend {
+  color: $base-black;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 16px;
+
+  @media (min-width: $tablet) {
+    margin-bottom: 20px;
+  }
+}
+
+.catalog-form__inputs {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+  align-items: center;
+  margin-top: 38px;
+
+  @media (min-width: $tablet) {
+    justify-content: start;
+    gap: 18px;
+    margin-top: 28px;
+  }
+}
+
+.catalog-form__range {
+  width: 280px;
+  margin: 0 auto;
+
+  @media (min-width: $tablet) {
+    width: 223px;
+  }
+
+  @media (min-width: $desktop) {
+    display: block;
+    width: 318px;
+  }
+}
+
+.catalog-form__input {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 2px solid $primary-lighter;
+  width: 118px;
+  background-color: $base-white;
+  text-align: center;
+  color: $base-black;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  font-family: inherit;
+
+  &:hover,
+  &:focus {
+    outline: none;
+    border: 2px solid $primary-darker;
+  }
+
+  &:disabled {
+    border: 2px solid $light-grey;
+    background-color: $lightest-grey-bg;
+    color: $base-grey;
+  }
+
+  @media (min-width: $tablet) {
+    width: 88px;
+  }
+
+  @media (min-width: $desktop) {
+    width: 134px;
+  }
+}
+
+.catalog-form__divider {
+  font-size: 10px;
+  color: $base-grey;
+}
+
+.catalog-form__slider {
+  max-width: 280px;
+  margin-bottom: 24px;
+  padding: 0 12px;
+
+  @media (min-width: $desktop) {
+    max-width: 318px;
+  }
+}
+
+.catalog-form__list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.catalog-form__list-label {
+  display: flex;
+  color: $base-black;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.catalog-form__button {
+  width: 280px;
+  padding: 8px 20px;
+
+  @media (min-width: $tablet) {
+    width: 137px;
+  }
+
+  @media (min-width: $desktop) {
+    width: 149px;
+  }
+}
+
+.catalog-form__button--reset {
+  background-color: $base-white;
+  color: $base-primary;
+
+  &:hover {
+    color: $base-white;
+  }
+
+  &:disabled {
+    background-color: $light-grey;
+  }
+}
+
+
+.catalog-form__footer {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+
+  @media (min-width: $tablet) {
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+
+  @media (min-width: $desktop) {
+    margin-bottom: 0;
+    margin-top: 10px;
+    justify-content: start;
+  }
+}
+
+.catalog-form__list-label input:checked + .custom-radio .custom-radio__checkmark {
+  display: block;
+}
+
+.catalog-form__list-label input:checked + .toggle .toggle__slider {
+  background: $base-primary;
+}
+
+.catalog-form__list-label input:checked + .toggle .toggle__slider::before {
+  transform: translateX(18px);
+}
+
+.catalog-form__input::placeholder {
+  color: $base-grey;
+  opacity: 1;
+}

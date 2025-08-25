@@ -1,0 +1,44 @@
+.burger {
+  width: 60px;
+  height: 60px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+
+  &:focus {
+    background-color: $base-secondary;
+  }
+
+  &:active {
+    background-color: $base-secondary;
+  }
+
+  @media (min-width: $tablet) {
+    display: none;
+  }
+
+  &--active {
+    .burger__line {
+      &:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+      }
+
+      &:nth-child(2) {
+        opacity: 0;
+      }
+
+      &:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+      }
+    }
+  }
+}
+
+.burger__line {
+  display: block;
+  width: 16px;
+  height: 2px;
+  background-color: $base-black;
+  margin: 4px auto;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}

@@ -1,0 +1,7 @@
+@import "mixins";
+$primary-font: "Montserrat", "Arial", "Helvetica", sans-serif;
+
+@include font-face("Montserrat", "Montserrat-Regular", 400);
+@include font-face("Montserrat", "Montserrat-Regular", 500);
+@include font-face("Montserrat", "Montserrat-SemiBold", 600);
+@include font-face("Montserrat", "Montserrat-Bold", 700);

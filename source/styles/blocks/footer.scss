@@ -1,0 +1,275 @@
+.footer {
+  padding: 22px 0 30px;
+  position: relative;
+
+  @media (min-width: $tablet) {
+    padding: 40px 0;
+  }
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @media (min-width: $tablet) {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 30px;
+  }
+
+  @media (min-width: $desktop) {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+}
+
+.footer__section {
+  @media (min-width: $tablet) {
+    border: none;
+    padding-bottom: 0;
+  }
+
+  &--info {
+    grid-column: 1 / -1;
+
+    @media (min-width: $desktop) {
+      grid-column: auto;
+    }
+  }
+}
+
+.footer__nav {
+  margin-top: 35px;
+
+  @media (min-width: $tablet) {
+    margin-top: 0;
+  }
+
+  &--media {
+    margin-top: 52px;
+
+    @media (min-width: $tablet) {
+      margin-top: 0;
+    }
+  }
+}
+
+.footer__contacts {
+  margin-top: 48px;
+
+  @media (min-width: $tablet) {
+    margin-top: 0;
+  }
+}
+
+.footer__section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: $base-grey;
+  transform: translateY(21px);
+
+  @media (min-width: $tablet) {
+    display: none;
+  }
+}
+
+.footer__logo-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @media (min-width: $desktop) {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+}
+
+
+.footer__social {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  @media (min-width: $desktop) {
+    margin-top: 50px;
+  }
+}
+
+.footer__social-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+
+  &:hover {
+    background-color: $base-secondary;
+  }
+
+  &:hover .footer__social-img {
+    color: $base-primary;
+  }
+
+  &:focus {
+    background-color: $base-secondary;
+  }
+
+  &:focus .footer__social-img {
+    color: $base-primary;
+  }
+
+  &:active {
+    background-color: $primary-opacity;
+  }
+
+  &:active .footer__social-img {
+    color: $base-primary;
+  }
+}
+
+
+.footer__social-img {
+  width: 100%;
+  color: $base-grey;
+}
+
+
+.footer__title {
+  color: $base-primary;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.28px;
+  margin-bottom: 16px;
+  margin-top: 24px;
+
+  @media (min-width: $desktop) {
+    margin-top: 9px;
+  }
+}
+
+.footer__title:last-of-type {
+  margin-bottom: 20px;
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style-type: none;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.33;
+  letter-spacing: 0.24px;
+  text-transform: uppercase;
+  color: $base-black;
+}
+
+.footer__list-link {
+  text-decoration: none;
+  color: $base-black;
+
+  &:hover,
+  &:focus {
+    color: $base-primary;
+  }
+
+  &:active {
+    color: $primary-darker;
+  }
+}
+
+.footer__address {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer__address-text {
+  position: relative;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+  color: $base-black;
+  margin-left: 20px;
+
+  @media (min-width: $tablet) {
+    margin-left: 39px;
+    width: 204px;
+  }
+
+  @media (min-width: $desktop) {
+    width: auto;
+    margin-left: 18px;
+  }
+}
+
+.footer__address-text::before {
+  content: "";
+  position: absolute;
+  mask-image: url("../../../icons/stack.svg#address");
+  width: 13px;
+  height: 16px;
+  top: 2px;
+  left: -19px;
+  background-color: $base-primary;
+}
+
+.footer__address-phone {
+  position: relative;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+  color: $base-black;
+  text-decoration: none;
+  margin-left: 20px;
+
+  @media (min-width: $tablet) {
+    margin-left: 40px;
+  }
+
+  @media (min-width: $desktop) {
+    margin-left: 18px;
+  }
+}
+
+.footer__address-phone::before {
+  content: "";
+  position: absolute;
+  mask-image: url("../../../icons/stack.svg#phone");
+  background-color: $base-primary;
+  width: 13px;
+  height: 16px;
+  top: 2px;
+  left: -19px;
+}
+
+.footer__logo-text {
+  display: none;
+
+  @media (min-width: $desktop) {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-top: 10px;
+  }
+}
+
+.footer__info > a {
+  text-decoration: none;
+  color: $base-black;
+}
